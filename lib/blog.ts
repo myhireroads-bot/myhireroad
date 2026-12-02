@@ -4,7 +4,7 @@ import { getSupabaseClient } from '@/lib/supabase';
 // Blog posts are stored in the Supabase `blog_posts` table and managed
 // from the admin at /admin/blog (see supabase/blog_posts.sql).
 
-export const siteUrl = 'https://www.myhireroads.com';
+export const siteUrl = 'https://www.myhireroad.com';
 export const BLOG_CACHE_TAG = 'blog-posts';
 export const DEFAULT_AUTHOR = 'Katherine Fasanella';
 

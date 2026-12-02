@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://www.myhireroads.com/sitemap.xml",
+    sitemap: "https://www.myhireroad.com/sitemap.xml",
   };
 }
